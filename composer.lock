@@ -1221,22 +1221,22 @@
         },
         {
             "name": "nowo-tech/routing-kit-bundle",
-            "version": "v1.18.0",
+            "version": "v1.20.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nowo-tech/RoutingKitBundle.git",
-                "reference": "71a8a01aee8b4744c538c40a2156d14d011a12e5"
+                "reference": "ed0ec29f87b64b08cc12b0572142b5d6d805cff6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nowo-tech/RoutingKitBundle/zipball/71a8a01aee8b4744c538c40a2156d14d011a12e5",
-                "reference": "71a8a01aee8b4744c538c40a2156d14d011a12e5",
+                "url": "https://api.github.com/repos/nowo-tech/RoutingKitBundle/zipball/ed0ec29f87b64b08cc12b0572142b5d6d805cff6",
+                "reference": "ed0ec29f87b64b08cc12b0572142b5d6d805cff6",
                 "shasum": ""
             },
             "require": {
                 "nowo-tech/form-kit-bundle": "^2.16",
                 "nowo-tech/transaction-contract": "^1.0",
-                "nowo-tech/ui-kit-bundle": "^2.2",
+                "nowo-tech/ui-kit-bundle": "^2.66",
                 "php": ">=8.2 <8.6",
                 "psr/clock": "^1.0",
                 "symfony/config": "^7.4 || ^8.0",
@@ -1319,7 +1319,7 @@
                 "issues": "https://github.com/nowo-tech/RoutingKitBundle/issues",
                 "source": "https://github.com/nowo-tech/RoutingKitBundle"
             },
-            "time": "2026-11-19T09:44:45+00:00"
+            "time": "2026-11-22T20:19:56+00:00"
         },
         {
             "name": "nowo-tech/transaction-contract",
@@ -1502,20 +1502,20 @@
         },
         {
             "name": "nowo-tech/ui-kit-bundle",
-            "version": "v2.74.1",
+            "version": "v2.79.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nowo-tech/UiKitBundle.git",
-                "reference": "758c7d9a60492f9ceddaf42128bd2aed652e774b"
+                "reference": "468125e1f4b11befab60519bdbfd7d2017fb212f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nowo-tech/UiKitBundle/zipball/758c7d9a60492f9ceddaf42128bd2aed652e774b",
-                "reference": "758c7d9a60492f9ceddaf42128bd2aed652e774b",
+                "url": "https://api.github.com/repos/nowo-tech/UiKitBundle/zipball/468125e1f4b11befab60519bdbfd7d2017fb212f",
+                "reference": "468125e1f4b11befab60519bdbfd7d2017fb212f",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2 <8.6",
+                "php": ">=8.2 <8.7",
                 "symfony/asset": "^7.4 || ^8.0",
                 "symfony/config": "^7.4 || ^8.0",
                 "symfony/dependency-injection": "^7.4 || ^8.0",
@@ -1601,7 +1601,7 @@
                 "issues": "https://github.com/nowo-tech/UiKitBundle/issues",
                 "source": "https://github.com/nowo-tech/UiKitBundle"
             },
-            "time": "2026-11-25T03:15:46+00:00"
+            "time": "2026-11-28T14:35:44+00:00"
         },
         {
             "name": "psr/cache",
