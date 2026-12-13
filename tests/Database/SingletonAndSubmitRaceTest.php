@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Nowo\BlogKitBundle\Tests\Database;
 
 use Doctrine\ORM\Events;
+use Nowo\BlogKitBundle\Controller\PublicCommentController;
 use Nowo\BlogKitBundle\Entity\BlogComment;
 use Nowo\BlogKitBundle\Entity\BlogSettings;
 use Nowo\BlogKitBundle\EventSubscriber\BlogKitConflictSubscriber;
@@ -205,7 +206,7 @@ final class SingletonAndSubmitRaceTest extends DatabaseTestCase
     private function commentRequest(): Request
     {
         $request = Request::create('/blog/post/comments', 'POST');
-        $request->attributes->set('_controller', 'Nowo\\BlogKitBundle\\Controller\\PublicCommentController::create');
+        $request->attributes->set('_controller', PublicCommentController::class . '::create');
 
         return $request;
     }
