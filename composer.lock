@@ -1151,21 +1151,21 @@
         },
         {
             "name": "nowo-tech/form-kit-bundle",
-            "version": "v2.25.2",
+            "version": "v2.25.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nowo-tech/FormKitBundle.git",
-                "reference": "da680b3eaf0627a906f4c5bcae8481adfb9dbd55"
+                "reference": "66c107d6e1ddad81999268b34910f4bce386c2a4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nowo-tech/FormKitBundle/zipball/da680b3eaf0627a906f4c5bcae8481adfb9dbd55",
-                "reference": "da680b3eaf0627a906f4c5bcae8481adfb9dbd55",
+                "url": "https://api.github.com/repos/nowo-tech/FormKitBundle/zipball/66c107d6e1ddad81999268b34910f4bce386c2a4",
+                "reference": "66c107d6e1ddad81999268b34910f4bce386c2a4",
                 "shasum": ""
             },
             "require": {
                 "doctrine/collections": "^2.2 || ^3.0",
-                "php": ">=8.2 <8.6",
+                "php": ">=8.2 <8.7",
                 "symfony/asset": "^7.4 || ^8.0",
                 "symfony/config": "^7.4 || ^8.0",
                 "symfony/dependency-injection": "^7.4 || ^8.0",
@@ -1264,28 +1264,31 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-26T12:47:35+00:00",
-            "published-time": "2026-11-26T12:49:12+00:00"
+            "time": "2026-12-13T16:18:30+00:00",
+            "published-time": "2026-12-13T16:20:43+00:00"
         },
         {
             "name": "nowo-tech/migrations-kit-contracts",
-            "version": "v1.0.0",
+            "version": "v1.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nowo-tech/MigrationsKitContracts.git",
-                "reference": "4e8bac5d985aa177c38b72b80ebf9d87dbb3eb8e"
+                "reference": "68492efb4fa6986ae68b0aefb7648319c10cacf1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nowo-tech/MigrationsKitContracts/zipball/4e8bac5d985aa177c38b72b80ebf9d87dbb3eb8e",
-                "reference": "4e8bac5d985aa177c38b72b80ebf9d87dbb3eb8e",
+                "url": "https://api.github.com/repos/nowo-tech/MigrationsKitContracts/zipball/68492efb4fa6986ae68b0aefb7648319c10cacf1",
+                "reference": "68492efb4fa6986ae68b0aefb7648319c10cacf1",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2 <8.6"
+                "php": ">=8.2 <8.7"
             },
             "require-dev": {
                 "friendsofphp/php-cs-fixer": "^3.0",
+                "igor-php/igor-php": "^0.10.0 || ^0.11.0 || ^0.12.0",
+                "nowo-tech/phpstan-frankenphp": "^1.0",
+                "phpstan/extension-installer": "^1.4",
                 "phpstan/phpstan": "^2.0",
                 "phpstan/phpstan-phpunit": "^2.0",
                 "phpunit/phpunit": "^10.0 || ^11.0",
@@ -1327,31 +1330,32 @@
                 "utf8mb4"
             ],
             "support": {
+                "docs": "https://github.com/nowo-tech/MigrationsKitContracts#documentation",
                 "issues": "https://github.com/nowo-tech/MigrationsKitContracts/issues",
                 "source": "https://github.com/nowo-tech/MigrationsKitContracts"
             },
-            "time": "2026-11-13T16:29:59+00:00",
-            "published-time": "2026-11-13T16:41:39+00:00"
+            "time": "2026-12-13T16:43:26+00:00",
+            "published-time": "2026-12-13T16:44:37+00:00"
         },
         {
             "name": "nowo-tech/routing-kit-bundle",
-            "version": "v1.20.1",
+            "version": "v1.20.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nowo-tech/RoutingKitBundle.git",
-                "reference": "ed0ec29f87b64b08cc12b0572142b5d6d805cff6"
+                "reference": "cafb894a9612bff8430cd2ef73ac94da019ff61b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nowo-tech/RoutingKitBundle/zipball/ed0ec29f87b64b08cc12b0572142b5d6d805cff6",
-                "reference": "ed0ec29f87b64b08cc12b0572142b5d6d805cff6",
+                "url": "https://api.github.com/repos/nowo-tech/RoutingKitBundle/zipball/cafb894a9612bff8430cd2ef73ac94da019ff61b",
+                "reference": "cafb894a9612bff8430cd2ef73ac94da019ff61b",
                 "shasum": ""
             },
             "require": {
                 "nowo-tech/form-kit-bundle": "^2.16",
                 "nowo-tech/transaction-contract": "^1.0",
                 "nowo-tech/ui-kit-bundle": "^2.66",
-                "php": ">=8.2 <8.6",
+                "php": ">=8.2 <8.7",
                 "psr/clock": "^1.0",
                 "symfony/config": "^7.4 || ^8.0",
                 "symfony/dependency-injection": "^7.4 || ^8.0",
@@ -1369,7 +1373,7 @@
             },
             "require-dev": {
                 "friendsofphp/php-cs-fixer": "^3.0",
-                "igor-php/igor-php": "^0.10.1",
+                "igor-php/igor-php": "^0.10.1 || ^0.11.0 || ^0.12.0",
                 "nowo-tech/phpstan-frankenphp": "^1.0",
                 "phpstan/extension-installer": "^1.4",
                 "phpstan/phpstan": "^2.3.1",
@@ -1433,8 +1437,8 @@
                 "issues": "https://github.com/nowo-tech/RoutingKitBundle/issues",
                 "source": "https://github.com/nowo-tech/RoutingKitBundle"
             },
-            "time": "2026-11-22T20:19:56+00:00",
-            "published-time": "2026-11-22T20:22:09+00:00"
+            "time": "2026-12-13T17:05:06+00:00",
+            "published-time": "2026-12-13T17:07:50+00:00"
         },
         {
             "name": "nowo-tech/transaction-contract",
@@ -1633,16 +1637,16 @@
         },
         {
             "name": "nowo-tech/ui-kit-bundle",
-            "version": "v2.82.0",
+            "version": "v2.83.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nowo-tech/UiKitBundle.git",
-                "reference": "f2541bd97cd07663a389de047915d993eb5d50c4"
+                "reference": "bcf299711c064446ef3b25b1de98280cf7e7063d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nowo-tech/UiKitBundle/zipball/f2541bd97cd07663a389de047915d993eb5d50c4",
-                "reference": "f2541bd97cd07663a389de047915d993eb5d50c4",
+                "url": "https://api.github.com/repos/nowo-tech/UiKitBundle/zipball/bcf299711c064446ef3b25b1de98280cf7e7063d",
+                "reference": "bcf299711c064446ef3b25b1de98280cf7e7063d",
                 "shasum": ""
             },
             "require": {
@@ -1663,7 +1667,7 @@
             },
             "require-dev": {
                 "friendsofphp/php-cs-fixer": "^3.0",
-                "igor-php/igor-php": "^0.9.7 || ^0.10.0 || ^0.11.0",
+                "igor-php/igor-php": "^0.9.7 || ^0.10.0 || ^0.11.0 || ^0.12.0",
                 "nowo-tech/brand-contracts": "^1.0",
                 "nowo-tech/phpstan-frankenphp": "^1.0",
                 "phpstan/extension-installer": "^1.0",
@@ -1732,8 +1736,8 @@
                 "issues": "https://github.com/nowo-tech/UiKitBundle/issues",
                 "source": "https://github.com/nowo-tech/UiKitBundle"
             },
-            "time": "2026-12-03T03:20:08+00:00",
-            "published-time": "2026-12-03T03:23:56+00:00"
+            "time": "2026-12-13T16:37:00+00:00",
+            "published-time": "2026-12-13T16:40:46+00:00"
         },
         {
             "name": "psr/cache",
@@ -7241,27 +7245,27 @@
         },
         {
             "name": "nowo-tech/phpstan-frankenphp",
-            "version": "v1.4.0",
+            "version": "v1.4.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nowo-tech/PhpStanFrankenPhp.git",
-                "reference": "18f1248fee12f6ed427536ac6885f0d6aaf2091a"
+                "reference": "5f7db26c89a08499271d2c32b3281c190c84b9ef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nowo-tech/PhpStanFrankenPhp/zipball/18f1248fee12f6ed427536ac6885f0d6aaf2091a",
-                "reference": "18f1248fee12f6ed427536ac6885f0d6aaf2091a",
+                "url": "https://api.github.com/repos/nowo-tech/PhpStanFrankenPhp/zipball/5f7db26c89a08499271d2c32b3281c190c84b9ef",
+                "reference": "5f7db26c89a08499271d2c32b3281c190c84b9ef",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2 <8.6",
+                "php": ">=8.2 <8.7",
                 "phpstan/phpstan": "^2.1.26"
             },
             "require-dev": {
                 "doctrine/dbal": "^4.2",
                 "doctrine/orm": "^3.3",
                 "friendsofphp/php-cs-fixer": "^3.0",
-                "igor-php/igor-php": "^0.10.0",
+                "igor-php/igor-php": "^0.10.0 || ^0.11.0 || ^0.12.0",
                 "phpstan/phpstan-phpunit": "^2.0",
                 "phpstan/phpstan-strict-rules": "^2.0",
                 "phpunit/phpunit": "^10.0 || ^11.0",
@@ -7327,8 +7331,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-15T02:26:27+00:00",
-            "published-time": "2026-11-15T02:27:38+00:00"
+            "time": "2026-12-13T16:57:41+00:00",
+            "published-time": "2026-12-13T16:59:54+00:00"
         },
         {
             "name": "phar-io/manifest",
