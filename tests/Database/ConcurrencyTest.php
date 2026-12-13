@@ -8,6 +8,7 @@ use DateTimeImmutable;
 use Doctrine\DBAL\Exception\UniqueConstraintViolationException;
 use Doctrine\ORM\Events;
 use Nowo\BlogKitBundle\Command\SyncBlogHashtagsCommand;
+use Nowo\BlogKitBundle\Controller\Admin\BlogCommentController;
 use Nowo\BlogKitBundle\Entity\BlogArticle;
 use Nowo\BlogKitBundle\Entity\BlogArticleTranslation;
 use Nowo\BlogKitBundle\Entity\BlogCommentStatus;
@@ -219,7 +220,7 @@ final class ConcurrencyTest extends DatabaseTestCase
 
     private function answer(Request $request, Throwable $failure): Response
     {
-        $request->attributes->set('_controller', 'Nowo\\BlogKitBundle\\Controller\\Admin\\BlogCommentController::approve');
+        $request->attributes->set('_controller', BlogCommentController::class . '::approve');
         $event = new ExceptionEvent($this->createStub(HttpKernelInterface::class), $request, HttpKernelInterface::MAIN_REQUEST, $failure);
         new BlogKitConflictSubscriber()->onKernelException($event);
         $response = $event->getResponse();

@@ -9,6 +9,7 @@ use Doctrine\DBAL\Exception\ConnectionLost;
 use Doctrine\DBAL\Exception\DeadlockException;
 use Doctrine\DBAL\Exception\UniqueConstraintViolationException;
 use Exception;
+use Nowo\BlogKitBundle\Controller\PublicCommentController;
 use Nowo\BlogKitBundle\EventSubscriber\BlogKitConflictSubscriber;
 use Nowo\TransactionContract\TransientStorageFailure;
 use Nowo\TransactionDoctrine\Symfony\Conflict\ConflictResponsePolicy;
@@ -32,7 +33,7 @@ use const JSON_THROW_ON_ERROR;
  */
 final class BlogKitConflictSubscriberTest extends TestCase
 {
-    private const string CONTROLLER = 'Nowo\\BlogKitBundle\\Controller\\PublicCommentController::create';
+    private const string CONTROLLER = PublicCommentController::class . '::create';
 
     #[Test]
     public function itListensBeforeTheFrameworkErrorListener(): void
