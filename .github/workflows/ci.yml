@@ -375,7 +375,11 @@ jobs:
           tools: composer:v2
           coverage: none
 
+      # This leg checks API compatibility with the AuditKit 1.x range the bundle still declares, so it lets Composer
+      # install 1.x releases that carry security advisories. Hosts must use an AuditKit release at or above the fixed one.
       - name: Install dependencies with AuditKit 1.x
+        env:
+          COMPOSER_NO_SECURITY_BLOCKING: '1'
         run: |
           composer require nowo-tech/audit-kit-bundle:^1.17 --no-update --no-interaction
           composer update nowo-tech/audit-kit-bundle -W --prefer-dist --no-progress --no-interaction
